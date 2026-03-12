@@ -1,0 +1,48 @@
+---
+description: Top-down doc update style for DOCS/
+globs: DOCS/**/*.md
+alwaysApply: false
+---
+
+# DOCS Update Style
+
+## Golden Rule
+NEVER delete or replace existing content. Append, amend, or annotate only.
+
+## Order
+Add new updates to the **top** of existing sections so the freshest info is first.
+
+## When Touching a Doc
+- Refresh any outdated sections you notice.
+- Keep log-type information and records; do not remove them.
+- If new info contradicts old: add a dated note; do not remove the original.
+
+## Breadth
+Do not amend, append, or replace documentary content unless the user explicitly asks.
+
+## Examples
+
+```markdown
+<!-- ❌ BAD: Replacing old content -->
+## Status
+Current: Phase 1 complete.
+
+<!-- ✅ GOOD: New block at top, old preserved -->
+## 2026-03-12 - Status Update
+Phase 1 complete.
+
+## 2026-03-11 - Status
+Phase 0 in progress.
+```
+
+```markdown
+<!-- ❌ BAD: Deleting a log entry -->
+<!-- Removed: "2026-03-10 - Initial draft" -->
+
+<!-- ✅ GOOD: Add correction with date, keep original -->
+## 2026-03-12 - Correction
+The initial draft date was 2026-03-10 (not 03-09).
+
+## 2026-03-10 - Initial draft
+...
+```

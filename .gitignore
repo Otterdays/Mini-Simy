@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+out/
+*.local
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temp
+*.log
+npm-debug.log*
+.cache/
+tmp/
+temp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (keep shared configs; ignore local)
+.idea/
+*.swp
+*.swo
+*~
+
+# Test and coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# Electron
+release/
+*.dmg
+*.exe
+*.AppImage
+
+# Vite
+vite-profile-*.cpuprofile

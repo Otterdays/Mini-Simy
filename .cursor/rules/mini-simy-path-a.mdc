@@ -1,0 +1,33 @@
+---
+description: Path A rapid-prototype rule for Mini Simy
+alwaysApply: true
+---
+
+# Mini Simy Path A Rule
+
+## Intent
+- Optimize for fast playable progress on Desktop using Path A.
+- Keep architecture clean enough to scale after prototype validation.
+
+## Required Working Style
+- Ship vertical slices, not isolated subsystems.
+- Keep simulation authoritative; render reads snapshots only.
+- Route player/UI input through commands, not direct state mutation.
+- Max 2 in-progress tickets at once from `DOCS/TICKETS.md`.
+- If blocked after 3 attempts, log to `DOCS/debugs/` and narrow scope.
+
+## Phase 0 Priorities
+- Implement `T-001`, `T-003`, `T-002`, then `T-004` in that order.
+- Maintain fixed simulation tick decoupled from render frame rate.
+- Keep HUD minimal: fps, tick rate, sim speed, clock placeholder.
+
+## Guardrails
+- Prefer simple solutions (KISS/YAGNI) over premature systems.
+- Avoid heavy ECS/event frameworks unless current tickets require them.
+- Every session should end in a runnable state.
+
+## Trace and Docs
+- Add trace tags in code when meaningful:
+  - `// [TRACE: ARCHITECTURE.md]`
+  - `// [TRACE: ROADMAP.md]`
+- Update `DOCS/SCRATCHPAD.md` and `DOCS/SUMMARY.md` at checkpoints.

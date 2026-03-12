@@ -1,0 +1,12 @@
+{
+  "preferredPlotBias": 0.65,
+  "simTickMs": 50,
+  "maxAccumulatorMs": 200,
+  "actorSpeed": 0.08,
+  "wanderRadius": 20,
+  "wanderTimeoutTicks": 120,
+  "dragSensitivity": 0.15,
+  "dragThreshold": 4,
+  "panSpeed": 0.4,
+  "zoomSensitivity": 0.05
+}
